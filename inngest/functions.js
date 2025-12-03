@@ -156,8 +156,10 @@ import { createClient as createDeepgramClient } from "@deepgram/sdk";
 import { inngest } from "./client"; // keep your existing inngest client import
 import axios from "axios";
 import { generateImageScript } from "../app/AiModel"; // keep as-is
-import { ConvexHttpClient } from "convex/http"; // server HTTP client for Convex
+// import { ConvexHttpClient } from "convex/server"; // server HTTP client for Convex
 import { api } from "../convex/_generated/api";
+import { ConvexHttpClient } from "convex/server";
+
 
 const ImagePromptScript = `Generate Image prompt of {style} style with all detils for each scene for 30 seconds video : script: {script}
 - Just Give specifing image prompt depends on the story line
