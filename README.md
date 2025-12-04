@@ -24,6 +24,9 @@ This project uses Next.js + Inngest + Convex + Deepgram + Custom AI Model APIs t
 
 📤 Automatic Upload to Dashboard
 
+
+
+
 🛠 Tech Stack
 
 Feature	Technology
@@ -45,6 +48,8 @@ Speech-to-Text	Deepgram
 Text-to-Speech	Aigurulab API
 
 HTTP Client	Axios
+
+
 
 
 ⚙️ How it Works
