@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+🚀 AI YouTube Short Video Generator
 
-## Getting Started
+Generate YouTube Shorts automatically using AI-powered script writing, text-to-speech, image generation, and video composition.
 
-First, run the development server:
+This project uses Next.js + Inngest + Convex + Deepgram + Custom AI Model APIs to create fully automated video content.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+📝 AI Script Generation
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🔊 Text-to-Speech Voice Generation (MP3)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🖼 AI Image Prompt Creation
 
-## Learn More
+🎨 AI Image Generation (SDXL / Flux)
 
-To learn more about Next.js, take a look at the following resources:
+📝 Automatic Captions via Deepgram
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+🗄 Database Storage using Convex
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+⚙️ Background Job Execution via Inngest
 
-## Deploy on Vercel
+🎬 Video Rendering Pipeline
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+📤 Automatic Upload to Dashboard
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🛠 Tech Stack
+Feature	Technology
+Frontend	Next.js (App Router)
+Backend	Next.js API Routes
+Background Jobs	Inngest
+Database	Convex
+AI Image Generation	Aigurulab API (SDXL / Flux)
+AI Script Model	Custom Model (generateImageScript)
+Speech-to-Text	Deepgram
+Text-to-Speech	Aigurulab API
+HTTP Client	Axios
